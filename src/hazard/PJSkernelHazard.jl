@@ -183,8 +183,9 @@ quadrature as `enumerate_area_scenarios`. `inputs` lists the GMM predictors to
 retain (use `merge_inputs(gmms...)` for GMMs needing more than the defaults).
 
 Slots whose representative cell lies beyond `r_far` (km, outer ring edge) use
-`far_n_xθ × far_n_yδ` hypocentre-position nodes instead of `n_xθ × n_yδ` (the
-package's tiered-quadrature idea); `r_far = Inf` disables this.
+`far_n_xθ × far_n_yδ` hypocentre-position nodes instead of `n_xθ × n_yδ`: at large
+distance the hypocentre position barely changes the site distance, so fewer nodes
+suffice; `r_far = Inf` disables this.
 
 `symmetry = :hybrid` (for a single-strike regime, e.g. strike 0 used as the base of a
 zone strike pmf, see [`rotate_projection`](@ref)): cells of rings starting inside

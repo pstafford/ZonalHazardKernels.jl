@@ -105,8 +105,7 @@ magnitude-bin mass), the magnitude-bin index of each over `n_m` uniform bins
 spanning the source MFD support, and the bin count. Factoring the magnitude-bin
 mass out lets a logic-tree branch's b-value/mmax re-apply it without recomputing
 any geometry — the enumeration contract behind
-[`compute_area_tree_hazard_reuse`](@ref) and the logic-tree compiler's ρ
-artifacts. Keyword arguments are the polar/source discretisation
+[`compute_area_tree_hazard_reuse`](@ref). Keyword arguments are the polar/source discretisation
 (`numθ, numr, n_m, n_z, n_θ, n_δ, n_xθ, n_yδ, n_rake`).
 """
 function enumerate_area_scenarios(asrc::AreaSource{T}, site::Site{T};
