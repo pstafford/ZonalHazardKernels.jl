@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nrml xmlns="http://openquake.org/xmlns/nrml/0.5">
+  <logicTree logicTreeID="gmlt">
+    <logicTreeBranchSet uncertaintyType="gmpeModel" branchSetID="g" applyToTectonicRegionType="Stable Continental Crust">
+      <logicTreeBranch branchID="g3">
+        <uncertaintyModel>[DouglasPJS]
+branch = 3</uncertaintyModel>
+        <uncertaintyWeight>1.0</uncertaintyWeight>
+      </logicTreeBranch>
+    </logicTreeBranchSet>
+  </logicTree>
+</nrml>

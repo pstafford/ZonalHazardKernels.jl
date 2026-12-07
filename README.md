@@ -54,9 +54,19 @@ rates = gr_bin_rates(medges, 0.05, 4.0, 1.0, 7.0) ./ 1e4  # N(M≥4) = 0.05/yr o
 λ     = H * rates                                         # annual exceedance rates
 ```
 
-## Reproducing the paper
+## Worked example and OpenQuake inputs
 
-The analysis scripts, input data and OpenQuake comparison inputs will be added in `paper/`.
+- `examples/uk_nshm2020_hinkley_point.jl` runs configuration C1 of the paper at Hinkley Point:
+  the 2020 UK national model's 22 zones with their full recurrence uncertainty, the regional
+  Mmax distribution, five depths and 15 GMM branches, 10,000 epistemic realisations, mean and
+  fractile PGA. It needs the BGS source model (`SSCmodel.zip` from
+  https://www.earthquakes.bgs.ac.uk/hazard/UKhazard2020.html); see the file's header.
+- `validation/openquake` holds the OpenQuake 3.25.1 inputs and output curves for the paper's
+  comparisons with OpenQuake, with a GSIM that evaluates the same Douglas et al. (2024)
+  coefficients as this package. See its README.
+
+The exactness of the factorisation (kernel against direct enumeration of the same ruptures) is
+checked in `test/kernel_hazard_test.jl`.
 
 ## Licence
 

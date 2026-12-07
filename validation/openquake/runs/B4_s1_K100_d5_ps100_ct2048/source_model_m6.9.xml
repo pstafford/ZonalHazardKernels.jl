@@ -1,0 +1,751 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nrml xmlns="http://openquake.org/xmlns/nrml/0.5" xmlns:gml="http://www.opengis.net/gml">
+  <sourceModel name="NSHM 2020 zones, Mmax 6.9">
+    <sourceGroup tectonicRegion="Stable Continental Crust" name="uk">
+      <areaSource id="z1p1" name="CORN1">
+        <areaGeometry discretization="5">
+          <gml:Polygon><gml:exterior><gml:LinearRing><gml:posList>-6.000000 49.850000 -3.360000 50.280000 -4.880000 51.370000 -6.000000 50.200000</gml:posList></gml:LinearRing></gml:exterior></gml:Polygon>
+          <upperSeismoDepth>0.0</upperSeismoDepth>
+          <lowerSeismoDepth>40.0</lowerSeismoDepth>
+        </areaGeometry>
+        <magScaleRel>WC1994</magScaleRel>
+        <ruptAspectRatio>1.5</ruptAspectRatio>
+        <truncGutenbergRichterMFD aValue="1.84180000" bValue="1.02250000" minMag="4" maxMag="6.9"/>
+        <nodalPlaneDist>
+          <nodalPlane probability="0.0625" strike="0" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="22.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="45" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="67.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="90" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="112.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="135" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="157.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="180" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="202.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="225" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="247.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="270" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="292.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="315" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="337.5" dip="90" rake="0"/>
+        </nodalPlaneDist>
+        <hypoDepthDist>
+          <hypoDepth probability="1.0" depth="10"/>
+        </hypoDepthDist>
+      </areaSource>
+      <areaSource id="z2p1" name="RHEN1">
+        <areaGeometry discretization="5">
+          <gml:Polygon><gml:exterior><gml:LinearRing><gml:posList>-5.260000 51.680000 -2.420000 51.380000 -2.020000 51.360000 1.080000 51.050000 1.790000 50.980000 1.160000 50.660000 0.680000 50.800000 -1.170000 50.560000 -3.360000 50.280000 -4.880000 51.370000</gml:posList></gml:LinearRing></gml:exterior></gml:Polygon>
+          <upperSeismoDepth>0.0</upperSeismoDepth>
+          <lowerSeismoDepth>40.0</lowerSeismoDepth>
+        </areaGeometry>
+        <magScaleRel>WC1994</magScaleRel>
+        <ruptAspectRatio>1.5</ruptAspectRatio>
+        <truncGutenbergRichterMFD aValue="1.64070000" bValue="0.99990000" minMag="4" maxMag="6.9"/>
+        <nodalPlaneDist>
+          <nodalPlane probability="0.0625" strike="0" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="22.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="45" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="67.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="90" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="112.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="135" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="157.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="180" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="202.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="225" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="247.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="270" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="292.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="315" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="337.5" dip="90" rake="0"/>
+        </nodalPlaneDist>
+        <hypoDepthDist>
+          <hypoDepth probability="1.0" depth="10"/>
+        </hypoDepthDist>
+      </areaSource>
+      <areaSource id="z3p1" name="WCHA1">
+        <areaGeometry discretization="5">
+          <gml:Polygon><gml:exterior><gml:LinearRing><gml:posList>-6.000000 48.250000 -6.000000 49.850000 -3.360000 50.280000 -1.170000 50.560000 0.680000 50.800000 1.160000 50.660000 1.830000 50.460000 1.300000 50.050000 0.210000 49.750000 -2.010000 49.750000 -3.000000 49.450000 -4.950000 48.720000</gml:posList></gml:LinearRing></gml:exterior></gml:Polygon>
+          <upperSeismoDepth>0.0</upperSeismoDepth>
+          <lowerSeismoDepth>40.0</lowerSeismoDepth>
+        </areaGeometry>
+        <magScaleRel>WC1994</magScaleRel>
+        <ruptAspectRatio>1.5</ruptAspectRatio>
+        <truncGutenbergRichterMFD aValue="2.07050000" bValue="0.98590000" minMag="4" maxMag="6.9"/>
+        <nodalPlaneDist>
+          <nodalPlane probability="0.0625" strike="0" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="22.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="45" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="67.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="90" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="112.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="135" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="157.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="180" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="202.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="225" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="247.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="270" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="292.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="315" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="337.5" dip="90" rake="0"/>
+        </nodalPlaneDist>
+        <hypoDepthDist>
+          <hypoDepth probability="1.0" depth="10"/>
+        </hypoDepthDist>
+      </areaSource>
+      <areaSource id="z4p1" name="DOVE1">
+        <areaGeometry discretization="5">
+          <gml:Polygon><gml:exterior><gml:LinearRing><gml:posList>2.000000 52.000000 1.080000 51.050000 1.790000 50.980000 2.360000 51.310000</gml:posList></gml:LinearRing></gml:exterior></gml:Polygon>
+          <upperSeismoDepth>0.0</upperSeismoDepth>
+          <lowerSeismoDepth>40.0</lowerSeismoDepth>
+        </areaGeometry>
+        <magScaleRel>WC1994</magScaleRel>
+        <ruptAspectRatio>1.5</ruptAspectRatio>
+        <truncGutenbergRichterMFD aValue="1.75690000" bValue="0.99730000" minMag="4" maxMag="6.9"/>
+        <nodalPlaneDist>
+          <nodalPlane probability="0.0625" strike="0" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="22.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="45" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="67.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="90" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="112.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="135" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="157.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="180" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="202.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="225" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="247.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="270" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="292.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="315" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="337.5" dip="90" rake="0"/>
+        </nodalPlaneDist>
+        <hypoDepthDist>
+          <hypoDepth probability="1.0" depth="10"/>
+        </hypoDepthDist>
+      </areaSource>
+      <areaSource id="z5p1" name="SLPT1">
+        <areaGeometry discretization="5">
+          <gml:Polygon><gml:exterior><gml:LinearRing><gml:posList>-0.350000 54.500000 0.700000 54.700000 3.350000 53.060000 2.890000 52.440000 0.900000 53.220000</gml:posList></gml:LinearRing></gml:exterior></gml:Polygon>
+          <upperSeismoDepth>0.0</upperSeismoDepth>
+          <lowerSeismoDepth>40.0</lowerSeismoDepth>
+        </areaGeometry>
+        <magScaleRel>WC1994</magScaleRel>
+        <ruptAspectRatio>1.5</ruptAspectRatio>
+        <truncGutenbergRichterMFD aValue="2.09620000" bValue="0.96970000" minMag="4" maxMag="6.9"/>
+        <nodalPlaneDist>
+          <nodalPlane probability="0.0625" strike="0" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="22.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="45" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="67.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="90" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="112.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="135" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="157.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="180" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="202.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="225" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="247.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="270" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="292.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="315" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="337.5" dip="90" rake="0"/>
+        </nodalPlaneDist>
+        <hypoDepthDist>
+          <hypoDepth probability="1.0" depth="10"/>
+        </hypoDepthDist>
+      </areaSource>
+      <areaSource id="z6p1" name="EANG1">
+        <areaGeometry discretization="5">
+          <gml:Polygon><gml:exterior><gml:LinearRing><gml:posList>0.900000 53.220000 2.890000 52.440000 2.000000 52.000000 1.080000 51.050000 1.050000 51.050000 -0.700000 52.700000 -1.000000 53.700000 -1.550000 54.150000 -0.350000 54.500000</gml:posList></gml:LinearRing></gml:exterior></gml:Polygon>
+          <upperSeismoDepth>0.0</upperSeismoDepth>
+          <lowerSeismoDepth>40.0</lowerSeismoDepth>
+        </areaGeometry>
+        <magScaleRel>WC1994</magScaleRel>
+        <ruptAspectRatio>1.5</ruptAspectRatio>
+        <truncGutenbergRichterMFD aValue="1.97360000" bValue="0.98950000" minMag="4" maxMag="6.9"/>
+        <nodalPlaneDist>
+          <nodalPlane probability="0.0625" strike="0" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="22.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="45" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="67.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="90" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="112.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="135" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="157.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="180" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="202.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="225" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="247.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="270" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="292.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="315" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="337.5" dip="90" rake="0"/>
+        </nodalPlaneDist>
+        <hypoDepthDist>
+          <hypoDepth probability="1.0" depth="10"/>
+        </hypoDepthDist>
+      </areaSource>
+      <areaSource id="z7p1" name="MMCE1">
+        <areaGeometry discretization="5">
+          <gml:Polygon><gml:exterior><gml:LinearRing><gml:posList>-2.420000 51.380000 -2.160000 53.140000 -0.700000 52.700000 1.050000 51.050000</gml:posList></gml:LinearRing></gml:exterior></gml:Polygon>
+          <upperSeismoDepth>0.0</upperSeismoDepth>
+          <lowerSeismoDepth>40.0</lowerSeismoDepth>
+        </areaGeometry>
+        <magScaleRel>WC1994</magScaleRel>
+        <ruptAspectRatio>1.5</ruptAspectRatio>
+        <truncGutenbergRichterMFD aValue="1.72600000" bValue="0.95960000" minMag="4" maxMag="6.9"/>
+        <nodalPlaneDist>
+          <nodalPlane probability="0.0625" strike="0" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="22.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="45" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="67.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="90" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="112.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="135" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="157.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="180" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="202.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="225" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="247.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="270" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="292.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="315" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="337.5" dip="90" rake="0"/>
+        </nodalPlaneDist>
+        <hypoDepthDist>
+          <hypoDepth probability="1.0" depth="10"/>
+        </hypoDepthDist>
+      </areaSource>
+      <areaSource id="z8p1" name="PENN1">
+        <areaGeometry discretization="5">
+          <gml:Polygon><gml:exterior><gml:LinearRing><gml:posList>-3.080000 55.040000 -2.380000 55.210000 -1.950000 54.480000 -1.550000 54.150000 -1.000000 53.700000 -0.700000 52.700000 -2.160000 53.140000 -2.360000 53.420000 -2.220000 53.900000 -2.560000 54.360000</gml:posList></gml:LinearRing></gml:exterior></gml:Polygon>
+          <upperSeismoDepth>0.0</upperSeismoDepth>
+          <lowerSeismoDepth>40.0</lowerSeismoDepth>
+        </areaGeometry>
+        <magScaleRel>WC1994</magScaleRel>
+        <ruptAspectRatio>1.5</ruptAspectRatio>
+        <truncGutenbergRichterMFD aValue="2.16950000" bValue="0.94150000" minMag="4" maxMag="6.9"/>
+        <nodalPlaneDist>
+          <nodalPlane probability="0.0625" strike="0" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="22.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="45" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="67.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="90" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="112.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="135" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="157.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="180" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="202.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="225" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="247.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="270" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="292.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="315" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="337.5" dip="90" rake="0"/>
+        </nodalPlaneDist>
+        <hypoDepthDist>
+          <hypoDepth probability="1.0" depth="10"/>
+        </hypoDepthDist>
+      </areaSource>
+      <areaSource id="z9p1" name="MMCW1">
+        <areaGeometry discretization="5">
+          <gml:Polygon><gml:exterior><gml:LinearRing><gml:posList>-5.260000 51.680000 -3.880000 52.180000 -2.360000 53.420000 -2.160000 53.140000 -2.420000 51.380000</gml:posList></gml:LinearRing></gml:exterior></gml:Polygon>
+          <upperSeismoDepth>0.0</upperSeismoDepth>
+          <lowerSeismoDepth>40.0</lowerSeismoDepth>
+        </areaGeometry>
+        <magScaleRel>WC1994</magScaleRel>
+        <ruptAspectRatio>1.5</ruptAspectRatio>
+        <truncGutenbergRichterMFD aValue="2.10670000" bValue="1.01210000" minMag="4" maxMag="4.5"/>
+        <nodalPlaneDist>
+          <nodalPlane probability="0.0625" strike="0" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="22.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="45" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="67.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="90" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="112.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="135" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="157.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="180" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="202.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="225" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="247.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="270" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="292.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="315" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="337.5" dip="90" rake="0"/>
+        </nodalPlaneDist>
+        <hypoDepthDist>
+          <hypoDepth probability="1.0" depth="10"/>
+        </hypoDepthDist>
+      </areaSource>
+      <areaSource id="z9p2" name="MMCW2">
+        <areaGeometry discretization="5">
+          <gml:Polygon><gml:exterior><gml:LinearRing><gml:posList>-5.260000 51.680000 -3.880000 52.180000 -2.360000 53.420000 -2.160000 53.140000 -2.420000 51.380000</gml:posList></gml:LinearRing></gml:exterior></gml:Polygon>
+          <upperSeismoDepth>0.0</upperSeismoDepth>
+          <lowerSeismoDepth>40.0</lowerSeismoDepth>
+        </areaGeometry>
+        <magScaleRel>WC1994</magScaleRel>
+        <ruptAspectRatio>1.5</ruptAspectRatio>
+        <truncGutenbergRichterMFD aValue="3.08290000" bValue="1.02380000" minMag="4.5" maxMag="6.9"/>
+        <nodalPlaneDist>
+          <nodalPlane probability="0.0625" strike="0" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="22.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="45" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="67.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="90" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="112.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="135" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="157.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="180" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="202.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="225" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="247.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="270" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="292.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="315" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="337.5" dip="90" rake="0"/>
+        </nodalPlaneDist>
+        <hypoDepthDist>
+          <hypoDepth probability="1.0" depth="10"/>
+        </hypoDepthDist>
+      </areaSource>
+      <areaSource id="z10p1" name="MENA1">
+        <areaGeometry discretization="5">
+          <gml:Polygon><gml:exterior><gml:LinearRing><gml:posList>-3.780000 53.350000 -3.660000 53.190000 -4.470000 52.870000 -4.630000 53.170000</gml:posList></gml:LinearRing></gml:exterior></gml:Polygon>
+          <upperSeismoDepth>0.0</upperSeismoDepth>
+          <lowerSeismoDepth>40.0</lowerSeismoDepth>
+        </areaGeometry>
+        <magScaleRel>WC1994</magScaleRel>
+        <ruptAspectRatio>1.5</ruptAspectRatio>
+        <truncGutenbergRichterMFD aValue="1.85910000" bValue="1.01070000" minMag="4" maxMag="4.5"/>
+        <nodalPlaneDist>
+          <nodalPlane probability="0.0625" strike="0" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="22.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="45" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="67.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="90" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="112.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="135" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="157.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="180" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="202.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="225" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="247.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="270" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="292.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="315" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="337.5" dip="90" rake="0"/>
+        </nodalPlaneDist>
+        <hypoDepthDist>
+          <hypoDepth probability="1.0" depth="10"/>
+        </hypoDepthDist>
+      </areaSource>
+      <areaSource id="z10p2" name="MENA2">
+        <areaGeometry discretization="5">
+          <gml:Polygon><gml:exterior><gml:LinearRing><gml:posList>-3.780000 53.350000 -3.660000 53.190000 -4.470000 52.870000 -4.630000 53.170000</gml:posList></gml:LinearRing></gml:exterior></gml:Polygon>
+          <upperSeismoDepth>0.0</upperSeismoDepth>
+          <lowerSeismoDepth>40.0</lowerSeismoDepth>
+        </areaGeometry>
+        <magScaleRel>WC1994</magScaleRel>
+        <ruptAspectRatio>1.5</ruptAspectRatio>
+        <truncGutenbergRichterMFD aValue="2.74590000" bValue="1.09810000" minMag="4.5" maxMag="6.9"/>
+        <nodalPlaneDist>
+          <nodalPlane probability="0.0625" strike="0" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="22.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="45" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="67.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="90" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="112.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="135" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="157.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="180" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="202.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="225" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="247.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="270" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="292.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="315" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="337.5" dip="90" rake="0"/>
+        </nodalPlaneDist>
+        <hypoDepthDist>
+          <hypoDepth probability="1.0" depth="10"/>
+        </hypoDepthDist>
+      </areaSource>
+      <areaSource id="z11p1" name="EISB1">
+        <areaGeometry discretization="5">
+          <gml:Polygon><gml:exterior><gml:LinearRing><gml:posList>-2.560000 54.360000 -2.220000 53.900000 -2.360000 53.420000 -3.660000 53.190000 -3.780000 53.350000 -4.630000 53.170000 -3.760000 54.080000</gml:posList></gml:LinearRing></gml:exterior></gml:Polygon>
+          <upperSeismoDepth>0.0</upperSeismoDepth>
+          <lowerSeismoDepth>40.0</lowerSeismoDepth>
+        </areaGeometry>
+        <magScaleRel>WC1994</magScaleRel>
+        <ruptAspectRatio>1.5</ruptAspectRatio>
+        <truncGutenbergRichterMFD aValue="1.82030000" bValue="0.98740000" minMag="4" maxMag="6.9"/>
+        <nodalPlaneDist>
+          <nodalPlane probability="0.0625" strike="0" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="22.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="45" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="67.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="90" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="112.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="135" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="157.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="180" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="202.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="225" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="247.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="270" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="292.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="315" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="337.5" dip="90" rake="0"/>
+        </nodalPlaneDist>
+        <hypoDepthDist>
+          <hypoDepth probability="1.0" depth="10"/>
+        </hypoDepthDist>
+      </areaSource>
+      <areaSource id="z12p1" name="CUMF1">
+        <areaGeometry discretization="5">
+          <gml:Polygon><gml:exterior><gml:LinearRing><gml:posList>-3.760000 54.080000 -2.560000 54.360000 -3.080000 55.040000 -3.760000 54.870000</gml:posList></gml:LinearRing></gml:exterior></gml:Polygon>
+          <upperSeismoDepth>0.0</upperSeismoDepth>
+          <lowerSeismoDepth>40.0</lowerSeismoDepth>
+        </areaGeometry>
+        <magScaleRel>WC1994</magScaleRel>
+        <ruptAspectRatio>1.5</ruptAspectRatio>
+        <truncGutenbergRichterMFD aValue="1.82770000" bValue="1.01830000" minMag="4" maxMag="6.9"/>
+        <nodalPlaneDist>
+          <nodalPlane probability="0.0625" strike="0" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="22.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="45" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="67.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="90" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="112.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="135" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="157.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="180" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="202.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="225" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="247.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="270" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="292.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="315" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="337.5" dip="90" rake="0"/>
+        </nodalPlaneDist>
+        <hypoDepthDist>
+          <hypoDepth probability="1.0" depth="10"/>
+        </hypoDepthDist>
+      </areaSource>
+      <areaSource id="z13p1" name="BALA1">
+        <areaGeometry discretization="5">
+          <gml:Polygon><gml:exterior><gml:LinearRing><gml:posList>-4.470000 52.870000 -3.660000 53.190000 -2.360000 53.420000 -3.880000 52.180000</gml:posList></gml:LinearRing></gml:exterior></gml:Polygon>
+          <upperSeismoDepth>0.0</upperSeismoDepth>
+          <lowerSeismoDepth>40.0</lowerSeismoDepth>
+        </areaGeometry>
+        <magScaleRel>WC1994</magScaleRel>
+        <ruptAspectRatio>1.5</ruptAspectRatio>
+        <truncGutenbergRichterMFD aValue="0.56820000" bValue="1.00000000" minMag="4" maxMag="6.9"/>
+        <nodalPlaneDist>
+          <nodalPlane probability="0.0625" strike="0" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="22.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="45" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="67.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="90" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="112.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="135" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="157.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="180" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="202.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="225" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="247.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="270" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="292.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="315" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="337.5" dip="90" rake="0"/>
+        </nodalPlaneDist>
+        <hypoDepthDist>
+          <hypoDepth probability="1.0" depth="10"/>
+        </hypoDepthDist>
+      </areaSource>
+      <areaSource id="z14p1" name="SC1M1">
+        <areaGeometry discretization="5">
+          <gml:Polygon><gml:exterior><gml:LinearRing><gml:posList>-2.380000 55.210000 -3.760000 54.870000 -5.310000 55.360000 -4.540000 55.660000 -3.450000 56.100000 -2.800000 55.900000</gml:posList></gml:LinearRing></gml:exterior></gml:Polygon>
+          <upperSeismoDepth>0.0</upperSeismoDepth>
+          <lowerSeismoDepth>40.0</lowerSeismoDepth>
+        </areaGeometry>
+        <magScaleRel>WC1994</magScaleRel>
+        <ruptAspectRatio>1.5</ruptAspectRatio>
+        <truncGutenbergRichterMFD aValue="1.20310000" bValue="1.01160000" minMag="4" maxMag="6.9"/>
+        <nodalPlaneDist>
+          <nodalPlane probability="0.0625" strike="0" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="22.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="45" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="67.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="90" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="112.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="135" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="157.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="180" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="202.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="225" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="247.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="270" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="292.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="315" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="337.5" dip="90" rake="0"/>
+        </nodalPlaneDist>
+        <hypoDepthDist>
+          <hypoDepth probability="1.0" depth="10"/>
+        </hypoDepthDist>
+      </areaSource>
+      <areaSource id="z15p1" name="SC341">
+        <areaGeometry discretization="5">
+          <gml:Polygon><gml:exterior><gml:LinearRing><gml:posList>-3.450000 56.100000 -3.830000 56.570000 -5.300000 56.370000 -6.600000 55.780000 -5.310000 55.360000 -4.540000 55.660000</gml:posList></gml:LinearRing></gml:exterior></gml:Polygon>
+          <upperSeismoDepth>0.0</upperSeismoDepth>
+          <lowerSeismoDepth>40.0</lowerSeismoDepth>
+        </areaGeometry>
+        <magScaleRel>WC1994</magScaleRel>
+        <ruptAspectRatio>1.5</ruptAspectRatio>
+        <truncGutenbergRichterMFD aValue="2.04640000" bValue="0.99390000" minMag="4" maxMag="6.9"/>
+        <nodalPlaneDist>
+          <nodalPlane probability="0.0625" strike="0" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="22.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="45" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="67.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="90" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="112.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="135" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="157.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="180" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="202.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="225" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="247.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="270" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="292.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="315" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="337.5" dip="90" rake="0"/>
+        </nodalPlaneDist>
+        <hypoDepthDist>
+          <hypoDepth probability="1.0" depth="10"/>
+        </hypoDepthDist>
+      </areaSource>
+      <areaSource id="z16p1" name="SC781">
+        <areaGeometry discretization="5">
+          <gml:Polygon><gml:exterior><gml:LinearRing><gml:posList>-4.050000 57.390000 -4.410000 57.530000 -5.750000 56.500000 -6.710000 56.030000 -6.600000 55.780000 -5.300000 56.370000</gml:posList></gml:LinearRing></gml:exterior></gml:Polygon>
+          <upperSeismoDepth>0.0</upperSeismoDepth>
+          <lowerSeismoDepth>40.0</lowerSeismoDepth>
+        </areaGeometry>
+        <magScaleRel>WC1994</magScaleRel>
+        <ruptAspectRatio>1.5</ruptAspectRatio>
+        <truncGutenbergRichterMFD aValue="2.18330000" bValue="0.98230000" minMag="4" maxMag="6.9"/>
+        <nodalPlaneDist>
+          <nodalPlane probability="0.0625" strike="0" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="22.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="45" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="67.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="90" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="112.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="135" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="157.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="180" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="202.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="225" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="247.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="270" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="292.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="315" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="337.5" dip="90" rake="0"/>
+        </nodalPlaneDist>
+        <hypoDepthDist>
+          <hypoDepth probability="1.0" depth="10"/>
+        </hypoDepthDist>
+      </areaSource>
+      <areaSource id="z17p1" name="SC91">
+        <areaGeometry discretization="5">
+          <gml:Polygon><gml:exterior><gml:LinearRing><gml:posList>-6.710000 56.030000 -6.020000 57.470000 -5.250000 58.050000 -4.410000 57.530000 -5.750000 56.500000</gml:posList></gml:LinearRing></gml:exterior></gml:Polygon>
+          <upperSeismoDepth>0.0</upperSeismoDepth>
+          <lowerSeismoDepth>40.0</lowerSeismoDepth>
+        </areaGeometry>
+        <magScaleRel>WC1994</magScaleRel>
+        <ruptAspectRatio>1.5</ruptAspectRatio>
+        <truncGutenbergRichterMFD aValue="2.31880000" bValue="1.03370000" minMag="4" maxMag="6.9"/>
+        <nodalPlaneDist>
+          <nodalPlane probability="0.0625" strike="0" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="22.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="45" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="67.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="90" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="112.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="135" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="157.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="180" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="202.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="225" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="247.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="270" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="292.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="315" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="337.5" dip="90" rake="0"/>
+        </nodalPlaneDist>
+        <hypoDepthDist>
+          <hypoDepth probability="1.0" depth="10"/>
+        </hypoDepthDist>
+      </areaSource>
+      <areaSource id="z18p1" name="ESCO1">
+        <areaGeometry discretization="5">
+          <gml:Polygon><gml:exterior><gml:LinearRing><gml:posList>-5.300000 56.370000 -4.050000 57.390000 -4.410000 57.530000 -5.250000 58.050000 -5.250000 60.000000 -2.500000 62.000000 1.400000 61.300000 0.700000 58.000000 3.200000 55.750000 4.000000 54.000000 3.780000 53.380000 3.350000 53.060000 0.700000 54.700000 -0.350000 54.500000 -1.550000 54.150000 -1.950000 54.480000 -2.380000 55.210000 -2.800000 55.900000 -3.450000 56.100000 -3.830000 56.570000</gml:posList></gml:LinearRing></gml:exterior></gml:Polygon>
+          <upperSeismoDepth>0.0</upperSeismoDepth>
+          <lowerSeismoDepth>40.0</lowerSeismoDepth>
+        </areaGeometry>
+        <magScaleRel>WC1994</magScaleRel>
+        <ruptAspectRatio>1.5</ruptAspectRatio>
+        <truncGutenbergRichterMFD aValue="2.17200000" bValue="1.00000000" minMag="4" maxMag="6.9"/>
+        <nodalPlaneDist>
+          <nodalPlane probability="0.0625" strike="0" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="22.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="45" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="67.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="90" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="112.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="135" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="157.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="180" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="202.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="225" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="247.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="270" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="292.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="315" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="337.5" dip="90" rake="0"/>
+        </nodalPlaneDist>
+        <hypoDepthDist>
+          <hypoDepth probability="1.0" depth="10"/>
+        </hypoDepthDist>
+      </areaSource>
+      <areaSource id="z19p1" name="IREL1">
+        <areaGeometry discretization="5">
+          <gml:Polygon><gml:exterior><gml:LinearRing><gml:posList>-5.250000 60.000000 -5.250000 58.050000 -6.020000 57.470000 -6.710000 56.030000 -6.600000 55.780000 -5.310000 55.360000 -3.760000 54.870000 -3.760000 54.080000 -4.630000 53.170000 -4.470000 52.870000 -3.880000 52.180000 -5.260000 51.680000 -4.880000 51.370000 -6.000000 50.200000 -6.000000 49.850000 -11.000000 52.000000 -11.000000 54.500000 -7.500000 58.660000</gml:posList></gml:LinearRing></gml:exterior></gml:Polygon>
+          <upperSeismoDepth>0.0</upperSeismoDepth>
+          <lowerSeismoDepth>40.0</lowerSeismoDepth>
+        </areaGeometry>
+        <magScaleRel>WC1994</magScaleRel>
+        <ruptAspectRatio>1.5</ruptAspectRatio>
+        <truncGutenbergRichterMFD aValue="1.49730000" bValue="1.00960000" minMag="4" maxMag="6.9"/>
+        <nodalPlaneDist>
+          <nodalPlane probability="0.0625" strike="0" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="22.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="45" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="67.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="90" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="112.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="135" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="157.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="180" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="202.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="225" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="247.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="270" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="292.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="315" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="337.5" dip="90" rake="0"/>
+        </nodalPlaneDist>
+        <hypoDepthDist>
+          <hypoDepth probability="1.0" depth="10"/>
+        </hypoDepthDist>
+      </areaSource>
+      <areaSource id="z20p1" name="VIKI1">
+        <areaGeometry discretization="5">
+          <gml:Polygon><gml:exterior><gml:LinearRing><gml:posList>1.400000 61.300000 2.200000 61.200000 3.300000 60.900000 3.000000 58.000000 0.700000 58.000000</gml:posList></gml:LinearRing></gml:exterior></gml:Polygon>
+          <upperSeismoDepth>0.0</upperSeismoDepth>
+          <lowerSeismoDepth>40.0</lowerSeismoDepth>
+        </areaGeometry>
+        <magScaleRel>WC1994</magScaleRel>
+        <ruptAspectRatio>1.5</ruptAspectRatio>
+        <truncGutenbergRichterMFD aValue="2.67890000" bValue="1.00920000" minMag="4" maxMag="6.9"/>
+        <nodalPlaneDist>
+          <nodalPlane probability="0.0625" strike="0" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="22.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="45" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="67.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="90" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="112.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="135" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="157.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="180" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="202.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="225" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="247.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="270" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="292.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="315" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="337.5" dip="90" rake="0"/>
+        </nodalPlaneDist>
+        <hypoDepthDist>
+          <hypoDepth probability="1.0" depth="10"/>
+        </hypoDepthDist>
+      </areaSource>
+      <areaSource id="z21p1" name="NORM1">
+        <areaGeometry discretization="5">
+          <gml:Polygon><gml:exterior><gml:LinearRing><gml:posList>-1.980000 49.770000 -0.520000 49.750000 0.640000 48.510000 -1.000000 47.970000 -2.350000 48.440000 -2.700000 49.530000</gml:posList></gml:LinearRing></gml:exterior></gml:Polygon>
+          <upperSeismoDepth>0.0</upperSeismoDepth>
+          <lowerSeismoDepth>40.0</lowerSeismoDepth>
+        </areaGeometry>
+        <magScaleRel>WC1994</magScaleRel>
+        <ruptAspectRatio>1.5</ruptAspectRatio>
+        <truncGutenbergRichterMFD aValue="2.11640000" bValue="0.85100000" minMag="4" maxMag="6.9"/>
+        <nodalPlaneDist>
+          <nodalPlane probability="0.0625" strike="0" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="22.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="45" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="67.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="90" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="112.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="135" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="157.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="180" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="202.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="225" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="247.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="270" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="292.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="315" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="337.5" dip="90" rake="0"/>
+        </nodalPlaneDist>
+        <hypoDepthDist>
+          <hypoDepth probability="1.0" depth="10"/>
+        </hypoDepthDist>
+      </areaSource>
+      <areaSource id="z22p1" name="PASC1">
+        <areaGeometry discretization="5">
+          <gml:Polygon><gml:exterior><gml:LinearRing><gml:posList>4.030000 49.700000 5.670000 50.250000 3.170000 51.310000 2.380000 51.330000 1.190000 50.670000</gml:posList></gml:LinearRing></gml:exterior></gml:Polygon>
+          <upperSeismoDepth>0.0</upperSeismoDepth>
+          <lowerSeismoDepth>40.0</lowerSeismoDepth>
+        </areaGeometry>
+        <magScaleRel>WC1994</magScaleRel>
+        <ruptAspectRatio>1.5</ruptAspectRatio>
+        <truncGutenbergRichterMFD aValue="2.26100000" bValue="0.99500000" minMag="4" maxMag="6.9"/>
+        <nodalPlaneDist>
+          <nodalPlane probability="0.0625" strike="0" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="22.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="45" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="67.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="90" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="112.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="135" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="157.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="180" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="202.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="225" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="247.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="270" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="292.5" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="315" dip="90" rake="0"/>
+          <nodalPlane probability="0.0625" strike="337.5" dip="90" rake="0"/>
+        </nodalPlaneDist>
+        <hypoDepthDist>
+          <hypoDepth probability="1.0" depth="10"/>
+        </hypoDepthDist>
+      </areaSource>
+    </sourceGroup>
+  </sourceModel>
+</nrml>

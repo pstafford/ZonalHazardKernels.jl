@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nrml xmlns="http://openquake.org/xmlns/nrml/0.5">
+  <logicTree logicTreeID="smlt">
+    <logicTreeBranchSet uncertaintyType="sourceModel" branchSetID="bs_sm">
+      <logicTreeBranch branchID="mmax1">
+        <uncertaintyModel>source_model_m6.5.xml</uncertaintyModel>
+        <uncertaintyWeight>1.0</uncertaintyWeight>
+      </logicTreeBranch>
+    </logicTreeBranchSet>
+
+  </logicTree>
+</nrml>

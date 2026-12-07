@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nrml xmlns="http://openquake.org/xmlns/nrml/0.5">
+  <logicTree logicTreeID="gmlt">
+    <logicTreeBranchSet uncertaintyType="gmpeModel" branchSetID="g1" applyToTectonicRegionType="Stable Continental Crust">
+      <logicTreeBranch branchID="b1">
+        <uncertaintyModel>[DouglasPJS]
+branch = 1
+coeffs = "package"
+sigma_fix = true</uncertaintyModel>
+        <uncertaintyWeight>0.200000000000</uncertaintyWeight>
+      </logicTreeBranch>
+      <logicTreeBranch branchID="b2">
+        <uncertaintyModel>[DouglasPJS]
+branch = 2
+coeffs = "package"
+sigma_fix = true</uncertaintyModel>
+        <uncertaintyWeight>0.200000000000</uncertaintyWeight>
+      </logicTreeBranch>
+      <logicTreeBranch branchID="b3">
+        <uncertaintyModel>[DouglasPJS]
+branch = 3
+coeffs = "package"
+sigma_fix = true</uncertaintyModel>
+        <uncertaintyWeight>0.200000000000</uncertaintyWeight>
+      </logicTreeBranch>
+      <logicTreeBranch branchID="b4">
+        <uncertaintyModel>[DouglasPJS]
+branch = 4
+coeffs = "package"
+sigma_fix = true</uncertaintyModel>
+        <uncertaintyWeight>0.200000000000</uncertaintyWeight>
+      </logicTreeBranch>
+      <logicTreeBranch branchID="b5">
+        <uncertaintyModel>[DouglasPJS]
+branch = 5
+coeffs = "package"
+sigma_fix = true</uncertaintyModel>
+        <uncertaintyWeight>0.200000000000</uncertaintyWeight>
+      </logicTreeBranch>
+    </logicTreeBranchSet>
+  </logicTree>
+</nrml>
