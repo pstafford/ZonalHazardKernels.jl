@@ -3,7 +3,9 @@
 Reference implementation of **factorised-kernel probabilistic seismic hazard analysis for zonal
 (area-source) seismicity**, accompanying:
 
-> Stafford, P. J. (in preparation). *[paper title]*.
+> Stafford, P. J. (in preparation). *Probabilistic seismic hazard for distributed seismicity as a
+> factorised linear map: exact reorganisation of the hazard integral for fast logic-tree and
+> national-scale calculations*.
 
 The method reorganises the classical hazard integral for area sources into a site-independent
 kernel, built once per region, and a cheap per-site projection, collapse and contraction. Every
