@@ -1,11 +1,17 @@
 # ZonalHazardKernels.jl
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25068153.svg)](https://doi.org/10.5281/zenodo.25068153)
+
 Reference implementation of **factorised-kernel probabilistic seismic hazard analysis for zonal
 (area-source) seismicity**, accompanying:
 
-> Stafford, P. J. (in preparation). *Probabilistic seismic hazard for distributed seismicity as a
+> Stafford, P. J. (submitted). *Probabilistic seismic hazard for distributed seismicity as a
 > factorised linear map: exact reorganisation of the hazard integral for fast logic-tree and
 > national-scale calculations*.
+
+The version used in the paper is v0.1.1, archived on Zenodo at
+[10.5281/zenodo.25068154](https://doi.org/10.5281/zenodo.25068154). The badge above links to the
+latest archived version.
 
 The method reorganises the classical hazard integral for area sources into a site-independent
 kernel, built once per region, and a cheap per-site projection, collapse and contraction. Every
