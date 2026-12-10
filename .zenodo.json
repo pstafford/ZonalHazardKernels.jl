@@ -1,0 +1,22 @@
+{
+  "title": "ZonalHazardKernels.jl: factorised-kernel probabilistic seismic hazard analysis for zonal seismicity",
+  "upload_type": "software",
+  "description": "<p>Reference implementation of factorised-kernel probabilistic seismic hazard analysis (PSHA) for zonal (area-source) seismicity. The hazard integral is reorganised exactly into a site-independent kernel, built once per region, a sparse geometric projection for each site, and a matrix of epistemic rate realisations, so that every realisation of the recurrence model costs a matrix product. The results are those of direct rupture enumeration on the same discretisation.</p><p>This release accompanies the article: Stafford, P. J., <em>Probabilistic seismic hazard for distributed seismicity as a factorised linear map: exact reorganisation of the hazard integral for fast logic-tree and national-scale calculations</em> (submitted to the Bulletin of Earthquake Engineering). It includes a worked example for configuration C1 at Hinkley Point, and the OpenQuake 3.25.1 input files and output curves for the article's main comparisons with OpenQuake.</p>",
+  "creators": [
+    {
+      "name": "Stafford, Peter J.",
+      "affiliation": "Imperial College London"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "probabilistic seismic hazard analysis",
+    "PSHA",
+    "logic trees",
+    "epistemic uncertainty",
+    "area sources",
+    "hazard kernels",
+    "Julia"
+  ]
+}

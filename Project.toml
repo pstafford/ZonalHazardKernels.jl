@@ -1,6 +1,6 @@
 name = "ZonalHazardKernels"
 uuid = "aec1df6f-ea46-4992-880a-10027ab66932"
-version = "0.1.0"
+version = "0.1.1"
 authors = ["Peter Stafford"]
 
 [deps]
